@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/activity", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/problems", "destination": "/index.html" }
+  ]
+}
